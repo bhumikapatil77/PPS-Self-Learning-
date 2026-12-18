@@ -3,10 +3,14 @@
 ##Student Detail
 
 
-•Name: Bhumika Sandip Patil 
+•Name: Bhumika Sandip Patil
+ 
 •Roll Number/PRN:16
-•Course:Programming Through Problem Solving 
+
+•Course:Programming Through Problem Solving
+
 •Academic Year:2026-2027
+
 
 #PROGRAMS
 
